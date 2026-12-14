@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Certificats%20Doc%20%26%20Juris.html"
+    }
+  ]
+}
