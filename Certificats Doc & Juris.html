@@ -92,7 +92,7 @@ let preparedSet=new Set();try{preparedSet=new Set(JSON.parse(LS.get("prepared")|
 const key=p=>p.name+"|"+p.phone;
 const CAN_SHARE=(()=>{try{return !!(navigator.canShare&&navigator.canShare({files:[new File(["x"],"a.jpg",{type:"image/jpeg"})]}))}catch(e){return false}})();
 const $=id=>document.getElementById(id);
-const ready=Promise.all([new Promise(r=>{tpl.onload=r}),(document.fonts?document.fonts.load('italic 600 40px "Bodoni Moda"').catch(()=>{}):Promise.resolve())]);tpl.src=IMG;
+const ready=Promise.all([new Promise(r=>{tpl.onload=r}),(document.fonts?document.fonts.load('italic 600 40px "Bodoni Moda"').catch(()=>{}):Promise.resolve())]);tpl.src="certificat.jpg";
 
 function normPhone(s){let d=(s||"").replace(/\D/g,"");if(d.startsWith("00"))d=d.slice(2);if(d.startsWith("0"))d="243"+d.slice(1);else if(d.length===9)d="243"+d;return d}
 function parse(txt){
